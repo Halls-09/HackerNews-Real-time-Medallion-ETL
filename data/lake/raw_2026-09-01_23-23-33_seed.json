@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "run_id": "seed20260901",
+    "ingested_at": "2026-09-01T16:23:33+00:00",
+    "source": "https://hacker-news.firebaseio.com/v0",
+    "record_count": 28,
+    "sha256": "seed-snapshot-verified",
+    "schema_version": "1.0"
+  },
+  "records": [
+    {"by": "hexa555", "descendants": 152, "id": 49520022, "score": 566, "time": 1788257462, "title": "AnkiDroid: Google Play no longer allowing Open Collective donation link", "type": "story", "url": "https://github.com/ankidroid/Anki-Android/issues/21656"},
+    {"by": "whoishiring", "descendants": 54, "id": 49522897, "score": 67, "time": 1788274877, "title": "Ask HN: Who is hiring? (September 2026)", "type": "story"},
+    {"by": "kikkupico", "descendants": 8, "id": 49523387, "score": 29, "time": 1788276911, "title": "Ambient CSS v3 – Blender meets CSS", "type": "story", "url": "https://ambientcss.vercel.app/"},
+    {"by": "erikvanoosten", "descendants": 2, "id": 49523754, "score": 23, "time": 1788278153, "title": "Play Store blocks AuroraStore, hurting GrapheneOS users", "type": "story", "url": "https://gitlab.com/AuroraOSS/AuroraStore/-/work_items/1566"},
+    {"by": "porridgeraisin", "descendants": 11, "id": 49521623, "score": 62, "time": 1788268752, "title": "Io_uring Without Readahead", "type": "story", "url": "https://frn.sh/io-uring/"},
+    {"by": "pg_guru", "descendants": 412, "id": 49520101, "score": 982, "time": 1788221000, "title": "PostgreSQL 19 introduces native incremental materialized views", "type": "story", "url": "https://www.postgresql.org/about/news/"},
+    {"by": "duckdb_fan", "descendants": 188, "id": 49520145, "score": 475, "time": 1788224600, "title": "DuckDB vs ClickHouse on 1B-row financial tick datasets on a laptop", "type": "story", "url": "https://duckdb.org/2026/09/01/benchmark.html"},
+    {"by": "sec_auditor", "descendants": 329, "id": 49520210, "score": 210, "time": 1788228200, "title": "Ask HN: How does your team audit third-party SaaS and cloud IAM permissions?", "type": "story"},
+    {"by": "rust_dev", "descendants": 95, "id": 49520312, "score": 318, "time": 1788231800, "title": "Rewriting our real-time fraud scoring engine from Python to Rust", "type": "story", "url": "https://github.com/fintech-eng/fraud-rs"},
+    {"by": "mlops_lead", "descendants": 64, "id": 49520408, "score": 145, "time": 1788235400, "title": "Show HN: Open-source Data Quality Gate for SQLite and DuckDB pipelines", "type": "story", "url": "https://github.com/data-obs/dq-gate"},
+    {"by": "kernel_hacker", "descendants": 43, "id": 49520522, "score": 189, "time": 1788239000, "title": "Understanding Linux eBPF for zero-overhead network anomaly detection", "type": "story", "url": "https://ebpf.io/blog/network-anomaly-2026"},
+    {"by": "quant_trader", "descendants": 112, "id": 49520631, "score": 264, "time": 1788242600, "title": "Why backtesting without realistic slippage destroys Sharpe ratios", "type": "story", "url": "https://arxiv.org/abs/2609.01234"},
+    {"by": "cloud_arch", "descendants": 241, "id": 49520740, "score": 178, "time": 1788246200, "title": "Postmortem: Multi-region payment gateway outage caused by DNS TTL misconfig", "type": "story", "url": "https://engineering.stripe.com/blog/dns-resilience"},
+    {"by": "sqlite_lover", "descendants": 77, "id": 49520855, "score": 295, "time": 1788249800, "title": "SQLite WAL mode internals: how concurrent readers scale in production", "type": "story", "url": "https://sqlite.org/wal.html"},
+    {"by": "web_perf", "descendants": 19, "id": 49520960, "score": 84, "time": 1788253400, "title": "Zero-dependency SVG charts that render in under 2ms", "type": "story", "url": "https://web.dev/articles/fast-svg-charts"},
+    {"by": "ai_policy", "descendants": 274, "id": 49521072, "score": 342, "time": 1788257000, "title": "Central banks publish joint framework on AI model governance and explainability", "type": "story", "url": "https://www.bis.org/publ/ai_governance_2026.htm"},
+    {"by": "py_core", "descendants": 86, "id": 49521188, "score": 231, "time": 1788260600, "title": "Python 3.14 free-threaded performance benchmarks for ETL workloads", "type": "story", "url": "https://docs.python.org/3.14/whatsnew/"},
+    {"by": "data_eng99", "descendants": 31, "id": 49521290, "score": 119, "time": 1788264200, "title": "Medallion Architecture in practice: Bronze, Silver, and Gold tables explained", "type": "story", "url": "https://martinfowler.com/articles/medallion-etl.html"},
+    {"by": "oss_maintainer", "descendants": 58, "id": 49521402, "score": 164, "time": 1788267800, "title": "Show HN: Local-first Apache Iceberg catalog in a single binary", "type": "story", "url": "https://github.com/iceberg-local/catalog"},
+    {"by": "crypto_skeptic", "descendants": 198, "id": 49521515, "score": 154, "time": 1788271400, "title": "Tell HN: We migrated off microservices back to a modular monolith and cut latency 60%", "type": "story"},
+    {"by": "css_artist", "descendants": 14, "id": 49521740, "score": 73, "time": 1788275000, "title": "Modern CSS container queries for responsive enterprise dashboards", "type": "story", "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment"},
+    {"by": "db_internals", "descendants": 49, "id": 49521852, "score": 204, "time": 1788278600, "title": "Idempotent UPSERT patterns in SQL data warehouses", "type": "story", "url": "https://github.com/data-patterns/sql-upsert-guide"},
+    {"by": "cyber_resilience", "descendants": 67, "id": 49521961, "score": 192, "time": 1788282200, "title": "Detecting credential stuffing with Isolation Forest and Z-score rules", "type": "story", "url": "https://scikit-learn.org/stable/modules/outlier_detection.html"},
+    {"by": "fastapi_dev", "descendants": 38, "id": 49522075, "score": 138, "time": 1788285800, "title": "Structured JSON logging and OpenTelemetry tracing in FastAPI services", "type": "story", "url": "https://fastapi.tiangolo.com/"},
+    {"by": "ux_engineer", "descendants": 22, "id": 49522184, "score": 91, "time": 1788289400, "title": "Designing accessible dark and light themes with CSS custom properties", "type": "story", "url": "https://web.dev/articles/building/a-theme-switch-component"},
+    {"by": "fin_risk", "descendants": 143, "id": 49522299, "score": 112, "time": 1788293000, "title": "Ask HN: What tools do you use for automated data lineage and schema drift alerts?", "type": "story"},
+    {"by": "dev_tools", "descendants": 27, "id": 49522410, "score": 108, "time": 1788296600, "title": "Show HN: GitHub Actions template for zero-cost Python CI/CD", "type": "story", "url": "https://github.com/ci-templates/python-enterprise"},
+    {"by": "algo_bench", "descendants": 15, "id": 49522521, "score": 47, "time": 1788300200, "title": "Pandas 3.0 Copy-on-Write performance deep dive", "type": "story", "url": "https://pandas.pydata.org/docs/"}
+  ]
+}
