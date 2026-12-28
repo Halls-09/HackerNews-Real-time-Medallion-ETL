@@ -141,7 +141,7 @@ This platform supports **three automated execution modes**:
 ## Project Structure
 
 ```text
-become-to-data-engineer/
+HackerNews-Real-time-Medallion-ETL/
 ├── .github/
 │   └── workflows/
 │       └── etl_schedule.yml    # CI tests, Next.js build & 6-hour scheduled ETL cron
@@ -193,8 +193,8 @@ become-to-data-engineer/
 
 ### 1. Clone & Install Backend Dependencies
 ```bash
-git clone https://github.com/kanil-outis/become-to-data-engineer.git
-cd become-to-data-engineer
+git clone https://github.com/Halls-09/HackerNews-Real-time-Medallion-ETL.git
+cd HackerNews-Real-time-Medallion-ETL
 pip install -r requirements.txt
 ```
 
